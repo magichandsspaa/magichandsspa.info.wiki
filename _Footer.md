@@ -1,1 +1,1 @@
-Magichandsspa.info kadıköy istanbul türkiye 05318954674
+Magichandsspa.info kadıköy istanbul türkiye 05318954674 https://github.com/magichandsspaa/magichandsspa.wiki.git
